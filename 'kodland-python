@@ -1,0 +1,25 @@
+meme_dict = {
+    "CRINGE": "Algo vergonhoso ou constrangedor",
+    "STALKEAR": "Investigar a vida de alguém online",
+    "VDD": "Abreviação da palavra verdade",
+    "BISCOITAR": "Postar algo apenas para chamar a atenção",
+    "HATER": "Pessoa que está constantemente criticando os outros",
+    "VLW": "Abreviação da palavra valeu",
+    "FLOPAR": "Algo que não fez sucesso",
+    "LOL": "Expressão usada para demonstrar risada",
+    "SHIPPAR": "Torcer para duas pessoas ficarem juntas",
+    "RANÇO": "Sentimento de antipatia por alguém"
+}
+
+print("Bem-vindo ao dicionário de palavras modernas!")
+print("Você pode consultar 5 palavras.")
+
+for i in range(5):
+    word = input("Digite uma palavra moderna: ").upper()
+
+    if word in meme_dict.keys():
+        print(meme_dict[word])
+    else:
+        print("Palavra não encontrada no dicionário.")
+
+print("Obrigado por utilizar nosso dicionário!")
